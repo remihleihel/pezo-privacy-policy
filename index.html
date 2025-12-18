@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Pezo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .last-updated {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            font-size: 1.5em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            color: #444;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+            color: #444;
+        }
+        
+        a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            h2 {
+                font-size: 1.3em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="last-updated"><strong>Last Updated:</strong> December 2025</p>
+        
+        <div class="section">
+            <h2>1. Introduction</h2>
+            <p>Pezo ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.</p>
+        </div>
+        
+        <div class="section">
+            <h2>2. Information We Collect</h2>
+            <p>Pezo is designed with privacy in mind. We collect and store the following information:</p>
+            <ul>
+                <li><strong>Financial Transactions:</strong> Income and expense records you manually enter or scan from receipts</li>
+                <li><strong>Receipt Images:</strong> Photos of receipts you choose to scan (stored locally on your device)</li>
+                <li><strong>Budgets and Goals:</strong> Financial goals and budget limits you set</li>
+                <li><strong>Account Information:</strong> Multiple account profiles you create (if using multi-account feature)</li>
+            </ul>
+            <p>All data is stored locally on your device using SQLite database. We do not collect personal identification information such as your name, email address, or phone number unless you explicitly provide it.</p>
+        </div>
+        
+        <div class="section">
+            <h2>3. How We Use Your Information</h2>
+            <p>Your data is used solely to provide the app's functionality:</p>
+            <ul>
+                <li>Track and categorize your income and expenses</li>
+                <li>Generate spending analytics and insights</li>
+                <li>Manage budgets and financial goals</li>
+                <li>Provide receipt scanning and OCR capabilities</li>
+                <li>Enable data export features</li>
+            </ul>
+            <p>We do not sell, rent, or share your financial data with third parties for marketing or advertising purposes.</p>
+        </div>
+        
+        <div class="section">
+            <h2>4. AI-Powered Analysis (Optional)</h2>
+            <p>Pezo offers an optional AI-powered "Should I Buy It?" feature that provides purchase recommendations:</p>
+            <ul>
+                <li>When you choose to use AI analysis, aggregated financial data (balance, income, spending patterns, category totals) is sent to OpenAI via our secure Cloudflare Worker</li>
+                <li>Individual transactions are NEVER sent - only summarized financial snapshots</li>
+                <li>OpenAI does not store your data per their privacy policy</li>
+                <li>AI analysis is rate-limited to 3 requests per day per user</li>
+                <li>You can choose to use offline calculations only and never use AI features</li>
+                <li>AI responses are cached locally for 7 days to reduce API calls</li>
+            </ul>
+            <p>You have full control over AI usage through the analysis mode selection in the app.</p>
+        </div>
+        
+        <div class="section">
+            <h2>5. Data Storage and Security</h2>
+            <ul>
+                <li>All data is stored locally on your device using SQLite database</li>
+                <li>Receipt images are stored in your device's local storage</li>
+                <li>Data is encrypted at rest using platform security features</li>
+                <li>We do not use cloud storage or cloud synchronization</li>
+                <li>Your data never leaves your device unless you explicitly export it</li>
+            </ul>
+            <p>We implement industry-standard security measures to protect your data, but no method of transmission or storage is 100% secure.</p>
+        </div>
+        
+        <div class="section">
+            <h2>6. Third-Party Services</h2>
+            <p>Pezo uses the following third-party services:</p>
+            <ul>
+                <li><strong>Google ML Kit:</strong> For receipt text recognition (OCR). Text recognition happens on-device.</li>
+                <li><strong>OpenAI (via Cloudflare Worker):</strong> For optional AI purchase analysis. Only used when you explicitly choose AI analysis mode.</li>
+                <li><strong>Cloudflare Workers:</strong> Secure proxy service for AI requests. Does not store your data.</li>
+            </ul>
+            <p>These services have their own privacy policies. We recommend reviewing them:</p>
+            <ul>
+                <li>Google ML Kit: <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer">https://developers.google.com/ml-kit/terms</a></li>
+                <li>OpenAI: <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener noreferrer">https://openai.com/policies/privacy-policy</a></li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>7. Your Rights and Choices</h2>
+            <p>You have complete control over your data:</p>
+            <ul>
+                <li><strong>Access:</strong> View all your transactions, budgets, and goals within the app</li>
+                <li><strong>Export:</strong> Export your data in JSON, CSV, or PDF formats</li>
+                <li><strong>Delete:</strong> Delete individual transactions or clear all data from Settings</li>
+                <li><strong>AI Control:</strong> Choose to never use AI features, use them automatically for borderline cases, or always use them</li>
+                <li><strong>Account Management:</strong> Create, switch, or delete multiple accounts</li>
+            </ul>
+            <p>You can manage your privacy preferences in the app Settings.</p>
+        </div>
+        
+        <div class="section">
+            <h2>8. Data Retention</h2>
+            <ul>
+                <li>Your data is stored on your device until you delete it</li>
+                <li>When you delete transactions or clear data, it is permanently removed from your device</li>
+                <li>We do not retain copies of deleted data</li>
+                <li>AI analysis cache expires after 7 days automatically</li>
+            </ul>
+            <p>If you uninstall the app, all local data is removed with the app.</p>
+        </div>
+        
+        <div class="section">
+            <h2>9. Children's Privacy</h2>
+            <p>Pezo is not intended for children under 13 years of age. We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.</p>
+        </div>
+        
+        <div class="section">
+            <h2>10. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date at the top of this policy. You are advised to review this Privacy Policy periodically for any changes.</p>
+        </div>
+        
+        <div class="section">
+            <h2>11. Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy or our data practices, please contact us through the app's Help & Support section in Settings.</p>
+            <p><strong>Email:</strong> <a href="mailto:developpers.applications@gmail.com">developpers.applications@gmail.com</a></p>
+        </div>
+    </div>
+</body>
+</html>
+
